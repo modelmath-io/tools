@@ -17,6 +17,9 @@ export function checkModel(svc, model, { paid = false } = {}) {
   return model;
 }
 
+/** The sign-up steps, without those that this command takes care of. */
+export const setupSteps = (svc) => svc.steps.filter((s) => !/box in step|^Use the model name/.test(s));
+
 export const isAccount = (s) => /^[0-9a-f]{32}$/i.test(String(s ?? "").trim());
 
 /** Everything needed to call a service: address, key and model. Throws with the next step when something is missing. */

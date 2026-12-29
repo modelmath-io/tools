@@ -24,7 +24,7 @@ This page is made from [data/free-data.js](../data/free-data.js) by `npm run doc
 - **Privacy:** Ollama says it does not see your prompts when a model runs on your computer. Avoid model names ending in cloud, which run on Ollama's servers.
 - **Use for:** Anything the model's own license allows.
 - **Models to start with:** `gemma4:e2b` (open model)
-- **Set up:** `modelmath setup ollama`
+- **Set up:** `modelmath setup ollama`, with [step-by-step help](KEYS.md#ollama)
 - **Sources, checked 2026-12-29:** [Quickstart](https://docs.ollama.com/quickstart), [Privacy FAQ](https://docs.ollama.com/faq), [Model sizes](https://ollama.com/library/gemma4/tags)
 
 <a id="nvidia"></a>
@@ -38,7 +38,7 @@ This page is made from [data/free-data.js](../data/free-data.js) by `npm run doc
 - **Privacy:** NVIDIA's trial terms let it use your prompts to improve its products. They also forbid confidential and personal information.
 - **Use for:** Testing and evaluation only. Not for production or real customers.
 - **Models to start with:** `nvidia/nemotron-3-ultra-550b-a55b` (open model), `nvidia/nemotron-3.5-lightning-30b-a3b` (open model)
-- **Set up:** `modelmath setup nvidia`
+- **Set up:** `modelmath setup nvidia`, with [step-by-step help](KEYS.md#nvidia)
 - **Sources, checked 2026-12-29:** [Model page](https://build.nvidia.com/nvidia/nemotron-3-ultra-550b-a55b), [Trial terms](https://assets.ngc.nvidia.com/products/api-catalog/legal/NVIDIA%20API%20Trial%20Terms%20of%20Service.pdf), [NVIDIA FAQ](https://forums.developer.nvidia.com/t/nvidia-nim-faq/300317), [Reported limits](https://mvalentsev.github.io/awesome-free-ai-coding/providers/nvidia-nim/)
 
 <a id="openrouter"></a>
@@ -52,7 +52,7 @@ This page is made from [data/free-data.js](../data/free-data.js) by `npm run doc
 - **Privacy:** OpenRouter does not store prompts by default, but some of the companies behind the free models may train on them. You can block those in your privacy settings.
 - **Use for:** Personal use and trying models. A different free model may answer each time.
 - **Models to start with:** `openrouter/free` (open model)
-- **Set up:** `modelmath setup openrouter`
+- **Set up:** `modelmath setup openrouter`, with [step-by-step help](KEYS.md#openrouter)
 - **Sources, checked 2026-12-29:** [Pricing](https://openrouter.ai/pricing), [Free router](https://openrouter.ai/docs/guides/routing/routers/free-router), [Privacy](https://openrouter.ai/docs/guides/privacy)
 
 <a id="google"></a>
@@ -66,7 +66,7 @@ This page is made from [data/free-data.js](../data/free-data.js) by `npm run doc
 - **Privacy:** Google says free-tier content is used to improve its products. Do not send anything private.
 - **Use for:** Personal projects and prototypes.
 - **Models to start with:** `gemini-3.8-flash` (not an open model)
-- **Set up:** `modelmath setup google`
+- **Set up:** `modelmath setup google`, with [step-by-step help](KEYS.md#google)
 - **Sources, checked 2026-12-29:** [Pricing and data use](https://aistudio.google.com/docs/pricing), [Connection details](https://ai.google.dev/gemini-api/docs/openai)
 
 <a id="groq"></a>
@@ -80,7 +80,7 @@ This page is made from [data/free-data.js](../data/free-data.js) by `npm run doc
 - **Privacy:** Groq says it does not keep prompts by default. It may log them for up to 30 days to protect reliability.
 - **Use for:** Personal use, small tools and prototypes.
 - **Models to start with:** `openai/gpt-oss-120b` (open model)
-- **Set up:** `modelmath setup groq`
+- **Set up:** `modelmath setup groq`, with [step-by-step help](KEYS.md#groq)
 - **Sources, checked 2026-12-29:** [Limits](https://console.groq.com/docs/rate-limits), [Data use](https://console.groq.com/docs/your-data)
 
 <a id="cloudflare"></a>
@@ -94,7 +94,7 @@ This page is made from [data/free-data.js](../data/free-data.js) by `npm run doc
 - **Privacy:** Cloudflare says Workers AI does not use your prompts to train models or keep them after answering.
 - **Use for:** Small apps and prototypes within the daily allowance.
 - **Models to start with:** `@cf/google/gemma-4-26b-a4b-it` (open model)
-- **Set up:** `modelmath setup cloudflare`
+- **Set up:** `modelmath setup cloudflare`, with [step-by-step help](KEYS.md#cloudflare)
 - **Sources, checked 2026-12-29:** [Pricing](https://developers.cloudflare.com/workers-ai/platform/pricing/), [Get a token](https://developers.cloudflare.com/workers-ai/get-started/rest-api/), [Connection details](https://developers.cloudflare.com/workers-ai/configuration/open-ai-compatibility/), [Data use](https://developers.cloudflare.com/workers-ai/platform/privacy/)
 
 ## Often listed as free, but not any more

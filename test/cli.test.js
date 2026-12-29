@@ -15,7 +15,7 @@ import { clean, findSecret } from "../src/util.js";
 import { modelsOf, SERVICES } from "../data/free-data.js";
 import { sessionConfig } from "../src/code.js";
 import { CODING_MODELS, sessionCost, TEST } from "../data/coding-models.js";
-import { render, renderCoding } from "../scripts/build-list.js";
+import { render, renderCoding, renderKeys } from "../scripts/build-list.js";
 
 const BIN = fileURLToPath(new URL("../bin/modelmath.js", import.meta.url));
 const KEY = "test-key-0123456789";
@@ -199,4 +199,5 @@ test("the command: a key inside a file is not sent", async () => {
 test("the list of services matches the data", () => {
   assert.equal(readFileSync(new URL("../docs/OPTIONS.md", import.meta.url), "utf8").replace(/\r\n/g, "\n"), render());
   assert.equal(readFileSync(new URL("../docs/CODING.md", import.meta.url), "utf8").replace(/\r\n/g, "\n"), renderCoding());
+  assert.equal(readFileSync(new URL("../docs/KEYS.md", import.meta.url), "utf8").replace(/\r\n/g, "\n"), renderKeys());
 });

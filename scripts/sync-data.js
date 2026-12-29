@@ -13,7 +13,8 @@ if (flag === "--check") { console.error("The site's data is different. Run this 
 const site = await import(pathToFileURL(resolve(from)).href);
 if (!site.SERVICES?.length) throw new Error("That file has no service list.");
 copyFileSync(from, here);
-const { render, renderCoding } = await import("./build-list.js");
+const { render, renderCoding, renderKeys } = await import("./build-list.js");
 writeFileSync(new URL("../docs/OPTIONS.md", import.meta.url), render());
 writeFileSync(new URL("../docs/CODING.md", import.meta.url), renderCoding());
+writeFileSync(new URL("../docs/KEYS.md", import.meta.url), renderKeys());
 console.log("Copied, and the pages in docs are updated. Run npm test before you commit.");

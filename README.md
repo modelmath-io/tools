@@ -31,6 +31,10 @@ modelmath setup
 
 To run models on your own computer, also install [Ollama](https://ollama.com/download) and open it. Setup then offers to download a model of 4.6 to 7.5 GB. Speed depends on your computer, and long tasks such as reviewing code can take minutes on a slow one.
 
+## Getting a key
+
+Models on your own computer need no key. For a hosted service, you create your own key on its website. Setup shows the steps, and they are also here: [NVIDIA](docs/KEYS.md#nvidia), [OpenRouter](docs/KEYS.md#openrouter), [Google](docs/KEYS.md#google), [Groq](docs/KEYS.md#groq), [Cloudflare](docs/KEYS.md#cloudflare).
+
 ## Everyday work
 
 ```sh

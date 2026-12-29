@@ -7,7 +7,7 @@ import { code, table } from "./code.js";
 import { CLI_TOOLS, guideFor, openCodeConfig, runEnv } from "./connect.js";
 import { copyText, git, runProgram } from "./process.js";
 import { hidden, question, readAll } from "./prompt.js";
-import { checkModel, connection, getService, isAccount } from "./services.js";
+import { checkModel, connection, getService, isAccount, setupSteps } from "./services.js";
 import { configFile, load, save } from "./store.js";
 import { clean, findSecret, UserError } from "./util.js";
 
@@ -166,7 +166,7 @@ async function setup(args, o, config) {
   note(`  Use for:   ${svc.use}`);
   if (daysOld(svc.checked) > STALE_DAYS) note(`  These facts were last checked on ${svc.checked}, so they may have changed.`);
   note("");
-  svc.steps.filter((s) => !/box in step/.test(s)).forEach((s, i) => note(`  ${i + 1}. ${s}`));
+  setupSteps(svc).forEach((s, i) => note(`  ${i + 1}. ${s}`));
   if (link.note) note(`\n${link.note}`);
   note(`\n  Open: ${link.url}\n`);
 
