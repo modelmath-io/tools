@@ -1,0 +1,13 @@
+name: Something does not work
+description: A problem with the command or a guide
+body:
+  - type: markdown
+    attributes: { value: "**Never paste your key.** If one is in the output, remove it first." }
+  - type: textarea
+    id: what
+    attributes: { label: "What did you run, and what happened?" }
+    validations: { required: true }
+  - type: input
+    id: system
+    attributes: { label: "Your system, and the output of node -v" }
+    validations: { required: true }

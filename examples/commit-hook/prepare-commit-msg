@@ -1,0 +1,12 @@
+#!/bin/sh
+# Suggests a commit message each time you run `git commit`.
+# If anything goes wrong, you get the normal empty message.
+
+# Leave messages that already exist alone (-m, merge, squash, amend).
+[ -z "$2" ] || exit 0
+
+message=$(modelmath commit </dev/null) || exit 0
+[ -n "$message" ] || exit 0
+{ printf '%s\n' "$message"; cat "$1"; } > "$1.modelmath" && cat "$1.modelmath" > "$1"
+rm -f "$1.modelmath"
+exit 0

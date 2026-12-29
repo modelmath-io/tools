@@ -1,0 +1,16 @@
+name: Suggest a service or an open model
+description: It must be usable without paying
+labels: [data]
+body:
+  - type: input
+    id: service
+    attributes: { label: Name and link }
+    validations: { required: true }
+  - type: textarea
+    id: limit
+    attributes: { label: "What is free, and is a card needed?" }
+    validations: { required: true }
+  - type: input
+    id: terms
+    attributes: { label: "Link to its limits, and to how it uses prompts" }
+    validations: { required: true }

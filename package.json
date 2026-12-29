@@ -1,0 +1,16 @@
+{
+  "name": "modelmath",
+  "version": "0.1.0",
+  "description": "Private AI on open models: run a model on your own computer, or use a hosted service with your own key.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "modelmath": "bin/modelmath.js" },
+  "files": ["bin", "src", "data"],
+  "engines": { "node": ">=20" },
+  "keywords": ["ai", "llm", "cli", "private-ai", "open-weight", "local-llm", "nvidia", "openrouter", "groq", "gemini", "ollama", "cloudflare"],
+  "scripts": {
+    "test": "node --test",
+    "docs": "node scripts/build-list.js",
+    "check:dates": "node scripts/check-dates.js"
+  }
+}

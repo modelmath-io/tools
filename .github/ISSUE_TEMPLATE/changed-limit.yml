@@ -1,0 +1,16 @@
+name: A limit or rule has changed
+description: Tell us about a service that no longer matches the list
+labels: [data]
+body:
+  - type: input
+    id: service
+    attributes: { label: "Which service?" }
+    validations: { required: true }
+  - type: textarea
+    id: change
+    attributes: { label: "What is different now?" }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: "Link to the service's own page", description: "If there is no page, say how you found out." }
+    validations: { required: true }
