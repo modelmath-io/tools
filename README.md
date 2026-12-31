@@ -1,5 +1,7 @@
 # ModelMath tools
 
+> **This project has moved to [modelmathai/tools](https://github.com/modelmathai/tools).** Updates, issues and new versions are there. The command is still `modelmath`. To switch, run `npm install -g github:modelmathai/tools`.
+
 **Private AI. Open models. From your terminal.**
 
 Run an open model on your own computer, and your text stays with you: no account, no key, no daily limit. When you need a larger model, use a hosted service with your own key. It costs nothing to start either way.
@@ -25,7 +27,7 @@ See [every option in detail](docs/OPTIONS.md), with limits, sources and the date
 You need [Node.js](https://nodejs.org) 20 or newer.
 
 ```sh
-npm install -g github:modelmath-io/tools
+npm install -g github:modelmathai/tools
 modelmath setup
 ```
 
@@ -114,6 +116,6 @@ Behind a company proxy, use Node.js 24 or newer and set `NODE_USE_ENV_PROXY=1`.
 
 ## Help keep it right
 
-Limits change often. If a fact is wrong, please [open an issue](../../issues/new/choose). See [CONTRIBUTING.md](CONTRIBUTING.md).
+Limits change often. If a fact is wrong, please [open an issue](https://github.com/modelmathai/tools/issues/new/choose). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 This project is independent. It is not made or endorsed by the services it lists. [MIT license](LICENSE).
